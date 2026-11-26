@@ -1,0 +1,491 @@
+{
+  "as_of": "2026-11-26",
+  "atlas_sha256": "a9148e2f3da19fb85a974c32896d3f56017dd0c56ddf4f10aa5849990f97bc8a",
+  "n_records": 610,
+  "source_counts": {
+    "gtg": 38,
+    "nrm": 220,
+    "rm": 281,
+    "orient": 10,
+    "nsam": 60,
+    "lnmm": 1
+  },
+  "n_exact_year": 540,
+  "n_approximate_or_range": 70,
+  "n_individual_descriptions": 145,
+  "individual_descriptions_by_source": {
+    "rm": 45,
+    "gtg": 37,
+    "orient": 3,
+    "nsam": 60
+  },
+  "exact_year_1930_1947": 372,
+  "annual_exact": {
+    "1890": 4,
+    "1894": 3,
+    "1896": 1,
+    "1897": 1,
+    "1898": 1,
+    "1900": 2,
+    "1901": 7,
+    "1902": 5,
+    "1903": 5,
+    "1904": 5,
+    "1905": 5,
+    "1906": 4,
+    "1907": 4,
+    "1908": 2,
+    "1909": 2,
+    "1910": 11,
+    "1911": 2,
+    "1912": 13,
+    "1913": 4,
+    "1914": 8,
+    "1915": 10,
+    "1916": 6,
+    "1917": 5,
+    "1918": 6,
+    "1919": 3,
+    "1920": 2,
+    "1921": 7,
+    "1922": 7,
+    "1923": 2,
+    "1924": 14,
+    "1925": 8,
+    "1926": 2,
+    "1927": 2,
+    "1928": 2,
+    "1929": 3,
+    "1930": 2,
+    "1931": 21,
+    "1932": 33,
+    "1933": 33,
+    "1934": 6,
+    "1935": 2,
+    "1936": 36,
+    "1937": 36,
+    "1938": 51,
+    "1939": 9,
+    "1940": 19,
+    "1941": 22,
+    "1942": 22,
+    "1943": 24,
+    "1944": 17,
+    "1945": 15,
+    "1946": 19,
+    "1947": 5
+  },
+  "editorial_periods": [
+    {
+      "start": 1890,
+      "end": 1906,
+      "n_exact": 43,
+      "medium_mentions": {
+        "other_or_unspecified": 22,
+        "oil_without_tempera_mention": 16,
+        "tempera_without_oil_mention": 5
+      }
+    },
+    {
+      "start": 1907,
+      "end": 1916,
+      "n_exact": 62,
+      "medium_mentions": {
+        "other_or_unspecified": 18,
+        "tempera_without_oil_mention": 42,
+        "tempera_and_oil": 1,
+        "oil_without_tempera_mention": 1
+      }
+    },
+    {
+      "start": 1917,
+      "end": 1919,
+      "n_exact": 14,
+      "medium_mentions": {
+        "oil_without_tempera_mention": 2,
+        "oil_tempera_named": 6,
+        "tempera_without_oil_mention": 3,
+        "tempera_and_oil": 1,
+        "other_or_unspecified": 2
+      }
+    },
+    {
+      "start": 1920,
+      "end": 1923,
+      "n_exact": 18,
+      "medium_mentions": {
+        "tempera_without_oil_mention": 9,
+        "oil_tempera_named": 8,
+        "other_or_unspecified": 1
+      }
+    },
+    {
+      "start": 1924,
+      "end": 1928,
+      "n_exact": 28,
+      "medium_mentions": {
+        "tempera_without_oil_mention": 26,
+        "other_or_unspecified": 1,
+        "tempera_and_oil": 1
+      }
+    },
+    {
+      "start": 1929,
+      "end": 1947,
+      "n_exact": 375,
+      "medium_mentions": {
+        "tempera_without_oil_mention": 374,
+        "other_or_unspecified": 1
+      }
+    }
+  ],
+  "author_list_comparison": [
+    {
+      "year": 1917,
+      "author_list_named_works": 95,
+      "atlas_exact_year_records": 5,
+      "author_list_explicit_numbered_drawings_block": null
+    },
+    {
+      "year": 1918,
+      "author_list_named_works": 117,
+      "atlas_exact_year_records": 6,
+      "author_list_explicit_numbered_drawings_block": null
+    },
+    {
+      "year": 1919,
+      "author_list_named_works": 135,
+      "atlas_exact_year_records": 3,
+      "author_list_explicit_numbered_drawings_block": 95
+    },
+    {
+      "year": 1920,
+      "author_list_named_works": 54,
+      "atlas_exact_year_records": 2,
+      "author_list_explicit_numbered_drawings_block": null
+    },
+    {
+      "year": 1921,
+      "author_list_named_works": 92,
+      "atlas_exact_year_records": 7,
+      "author_list_explicit_numbered_drawings_block": null
+    },
+    {
+      "year": 1922,
+      "author_list_named_works": 55,
+      "atlas_exact_year_records": 7,
+      "author_list_explicit_numbered_drawings_block": null
+    },
+    {
+      "year": 1923,
+      "author_list_named_works": 14,
+      "atlas_exact_year_records": 2,
+      "author_list_explicit_numbered_drawings_block": null
+    },
+    {
+      "year": 1924,
+      "author_list_named_works": 82,
+      "atlas_exact_year_records": 14,
+      "author_list_explicit_numbered_drawings_block": null
+    }
+  ],
+  "medium_records_1917_1923": [
+    {
+      "id": "nrm-700026",
+      "title": "Приказ",
+      "year": 1917,
+      "source": "nrm",
+      "medium": "Холст, масло",
+      "group": "oil_without_tempera_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700026"
+    },
+    {
+      "id": "nrm-700027",
+      "title": "Клад захороненный",
+      "year": 1917,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700027"
+    },
+    {
+      "id": "nrm-700028",
+      "title": "Покаяние",
+      "year": 1917,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700028"
+    },
+    {
+      "id": "rm-29628",
+      "title": "Святой остров",
+      "year": 1917,
+      "source": "rm",
+      "medium": "Холст, темпера. 49 x 77",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zh-5503/index.php"
+    },
+    {
+      "id": "rm-49403",
+      "title": "Первая стрела",
+      "year": 1917,
+      "source": "rm",
+      "medium": "Холст, темпера. 49,5 x 77",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zh-11873/index.php"
+    },
+    {
+      "id": "nrm-700029",
+      "title": "Град умерший",
+      "year": 1918,
+      "source": "nrm",
+      "medium": "Дерево, масло",
+      "group": "oil_without_tempera_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700029"
+    },
+    {
+      "id": "nrm-700030",
+      "title": "Властитель ночи",
+      "year": 1918,
+      "source": "nrm",
+      "medium": "Oil tempera on wood",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700030"
+    },
+    {
+      "id": "nrm-700230",
+      "title": "Двор в Карелии. Этюд",
+      "year": 1918,
+      "source": "nrm",
+      "medium": "Oil tempera on wood",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700230"
+    },
+    {
+      "id": "nrm-700231",
+      "title": "Карельский этюд",
+      "year": 1918,
+      "source": "nrm",
+      "medium": "Oil tempera on wood",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700231"
+    },
+    {
+      "id": "nrm-702279",
+      "title": "Всадник утра",
+      "year": 1918,
+      "source": "nrm",
+      "medium": "Oil tempera on cardboard",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702279"
+    },
+    {
+      "id": "orient-doch-vikinga",
+      "title": "Дочь викинга",
+      "year": 1918,
+      "source": "orient",
+      "medium": "Фанера, темпера, масло",
+      "group": "tempera_and_oil",
+      "sourceUrl": "https://www.orientmuseum.ru/events/2018/roerich_svytini/index.php"
+    },
+    {
+      "id": "nrm-700031",
+      "title": "Эскиз костюма",
+      "year": 1919,
+      "source": "nrm",
+      "medium": "Gouache, gold, and watercolor on paper",
+      "group": "other_or_unspecified",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700031"
+    },
+    {
+      "id": "nrm-700032",
+      "title": "Эскиз костюма",
+      "year": 1919,
+      "source": "nrm",
+      "medium": "Gouache, india ink, and gold on black paper",
+      "group": "other_or_unspecified",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700032"
+    },
+    {
+      "id": "nrm-700033",
+      "title": "Берег (Леденец)",
+      "year": 1919,
+      "source": "nrm",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700033"
+    },
+    {
+      "id": "nrm-700034",
+      "title": "Песнь утра",
+      "year": 1920,
+      "source": "nrm",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700034"
+    },
+    {
+      "id": "nrm-700035",
+      "title": "Песнь потока",
+      "year": 1920,
+      "source": "nrm",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700035"
+    },
+    {
+      "id": "gtg-20217",
+      "title": "Пещеры в скалах. Нью-Мексико",
+      "year": 1921,
+      "source": "gtg",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://my.tretyakov.ru/app/masterpiece/20217"
+    },
+    {
+      "id": "nrm-700036",
+      "title": "Снегурочка и Лель",
+      "year": 1921,
+      "source": "nrm",
+      "medium": "Картон, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700036"
+    },
+    {
+      "id": "nrm-702560",
+      "title": "Пейзаж Нью-Мексико",
+      "year": 1921,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702560"
+    },
+    {
+      "id": "nrm-702572",
+      "title": "Рио-Гранде",
+      "year": 1921,
+      "source": "nrm",
+      "medium": "Oil tempera on cardboard",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702572"
+    },
+    {
+      "id": "nrm-702579",
+      "title": "Руины Белого дома в каньоне де Шей",
+      "year": 1921,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702579"
+    },
+    {
+      "id": "nrm-702581",
+      "title": "Пейзаж Нью-Мексико",
+      "year": 1921,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702581"
+    },
+    {
+      "id": "nrm-702692",
+      "title": "Пейзаж Нью-Мексико",
+      "year": 1921,
+      "source": "nrm",
+      "medium": "Oil tempera on cardboard",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702692"
+    },
+    {
+      "id": "nrm-700037",
+      "title": "Древний Псков",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700037"
+    },
+    {
+      "id": "nrm-700038",
+      "title": "Монхеган, Мэн",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700038"
+    },
+    {
+      "id": "nrm-700039",
+      "title": "Псков",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Картон, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700039"
+    },
+    {
+      "id": "nrm-700040",
+      "title": "Стражи снега",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700040"
+    },
+    {
+      "id": "nrm-700041",
+      "title": "Белое облако",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Pencil, gouache, ceruse, and watercolor on cardboard",
+      "group": "other_or_unspecified",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700041"
+    },
+    {
+      "id": "nrm-702664",
+      "title": "Монхеган, Мэн",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702664"
+    },
+    {
+      "id": "nrm-702674",
+      "title": "Монхеган, Мэн",
+      "year": 1922,
+      "source": "nrm",
+      "medium": "Oil tempera on canvas",
+      "group": "oil_tempera_named",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=702674"
+    },
+    {
+      "id": "nrm-700043",
+      "title": "Мост Славы",
+      "year": 1923,
+      "source": "nrm",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://roerich.org/museum-paintings-catalogue.php?viewNr=4&catgNr=51&imgNr=700043"
+    },
+    {
+      "id": "orient-chudo",
+      "title": "Чудо",
+      "year": 1923,
+      "source": "orient",
+      "medium": "Холст, темпера",
+      "group": "tempera_without_oil_mention",
+      "sourceUrl": "https://www.orientmuseum.ru/events/2020/rerih-chudo/index.php"
+    }
+  ],
+  "notes": [
+    "Atlas records are a selection from six collections, not all works produced or all holdings.",
+    "Exact means one year with approximate=false; 70 range/approximate records are not assigned a point year.",
+    "Descriptions use cleaned individual fields; source captions and shared paragraphs are excluded.",
+    "Medium groups describe catalogue wording, not laboratory verification. Other materials may co-occur.",
+    "Oil tempera is preserved as a named medium, distinct from explicitly listing tempera and oil. Do not split it into two techniques.",
+    "Author list includes drawings and known omissions. No percentage coverage or productivity is inferred.",
+    "The 95-drawing block is identified only for 1919; blanks for other years do not mean zero drawings."
+  ]
+}
