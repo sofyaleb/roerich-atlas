@@ -1,0 +1,24 @@
+.project-author{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px;border-top:1px solid var(--line);padding:20px 0 24px;margin:0 0 16px}
+.project-author-credit{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0}
+.project-author-credit span{font-size:14px;color:var(--muted)}
+.project-author-credit strong{font:500 28px/1.2 var(--serif);letter-spacing:-.02em}
+.project-author-links{display:flex;align-items:center;flex-wrap:wrap;gap:18px 24px;font-size:14px}
+.project-author-links a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px}
+.project-author-links a:hover{border-color:var(--accent)}
+.project-citation{flex-basis:100%;margin-top:-4px;font-size:14px;line-height:1.7}
+.project-citation>summary{cursor:pointer;color:var(--accent);width:fit-content;text-underline-offset:4px}
+.project-citation[open]>summary{margin-bottom:20px}
+.project-citation-content{background:var(--tint);border-left:3px solid var(--accent);padding:26px 30px;max-width:980px}
+.project-citation-content h2{font:500 34px/1.1 var(--serif);margin:0 0 18px;letter-spacing:-.02em}
+.project-citation-text{font-size:16px;line-height:1.8;margin:0 0 18px;overflow-wrap:anywhere}
+.citation-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px}
+.citation-actions button{font-size:14px;padding:9px 15px;border:1px solid var(--accent);border-radius:3px;color:var(--accent)}
+.citation-actions button:hover{background:var(--paper)}
+.citation-actions a{color:var(--accent);text-underline-offset:4px}
+.citation-status{font-size:14px;color:var(--accent);margin:12px 0 0;min-height:1.5em}
+.citation-bibtex{margin-top:16px}
+.citation-bibtex summary{cursor:pointer;color:var(--accent);width:fit-content}
+.citation-bibtex pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.7;background:var(--paper);padding:18px 20px;border:1px solid var(--line);margin:14px 0}
+.citation-note{font-size:14px;color:var(--muted);line-height:1.75;margin:16px 0 0;max-width:80ch}
+@media(max-width:850px){.project-author{gap:16px;padding:20px 0;margin-bottom:14px}.project-author-links{gap:14px 20px}}
+@media(max-width:600px){.project-author{margin-bottom:18px}.project-author-credit{gap:6px 10px}.project-author-credit strong{font-size:25px}.project-author-links{font-size:14px;gap:12px 18px}.project-author-links a:first-child{flex-basis:100%;width:fit-content}.project-citation{margin-top:0}.project-citation-content{padding:22px 20px}.project-citation-content h2{font-size:30px}.citation-bibtex pre{padding:14px 12px;font-size:12px}}
